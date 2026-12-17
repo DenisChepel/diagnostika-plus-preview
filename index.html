@@ -23,7 +23,8 @@
 				<div class="header__main">
 					<div class="header__brand logo">
 						<a href="./index.html">
-							<img src="./images/logo-diagnostikaplus.svg" width="238" height="49" alt="Діагностика плюс">
+							<img class="logo__mark" src="./images/logo-mark.svg" width="38" height="49" alt="">
+							<span class="logo__name" translate="no">Діагностика <span>плюс</span></span>
 						</a>
 					</div>
 					<div class="header__search-wrap">
@@ -171,45 +172,33 @@
 						<div class="hero__slide" role="group" aria-roledescription="slide" aria-label="1 of 3">
 							<div class="shell">
 								<div class="hero__content">
-									<div class="hero__lab">
-										<div class="hero__lab-logo">
-											<img src="./images/logo-mtm.webp" width="418" height="233" alt="">
-										</div>
-										<div class="hero__lab-text">
-											<span class="hero__lab-label">Лабораторні дослідження&nbsp;виконує</span>
-											<span class="hero__lab-name">ТОВ «МЦ «МТМ»»</span>
-											<span class="hero__lab-badge">Акредитована лабораторія · ISO&nbsp;15189</span>
-										</div>
-									</div>
 									<div class="hero__text">
 										<h1>Аналізи, результатам яких довіряють лікарі</h1>
 									</div>
 									<div class="hero__lead">
-										<p>Понад 1 100 видів досліджень на власному обладнанні. Здавайте у пункті прийому — результат вже за 24 години.</p>
+										<p><strong class="hero__accent">Акредитована лабораторія ISO&nbsp;15189.</strong><br>Дослідження виконує <strong>ТОВ «Медичний центр «МТМ»</strong>. Працюємо на сучасному сертифікованому обладнанні, яке регулярно проходить метрологічну повірку та калібрування.</p>
 									</div>
 									<div class="actions hero__actions">
 										<a class="btn" href="./prices.html">Обрати аналіз</a>
-										<a class="btn btn--outline" href="./appointment.html">Записатись на прийом</a>
+										<a class="btn btn--outline" href="./appointment.html">Консультація щодо аналізів</a>
 									</div>
 									<ul class="hero__stats">
-										<li class="hero__stat"><span>1 100+</span><span>видів досліджень</span></li>
-										<li class="hero__stat hero__stat--green"><span>24 год</span><span>середній термін</span></li>
-										<li class="hero__stat hero__stat--red"><span>14 років</span><span>на ринку України</span></li>
+										<li class="hero__stat">
+											<span>1 100+</span>
+											<span>видів досліджень</span>
+										</li>
+										<li class="hero__stat">
+											<span>24 год</span>
+											<span>середній термін</span>
+										</li>
+										<li class="hero__stat">
+											<span>14 років</span>
+											<span>на ринку України</span>
+										</li>
 									</ul>
 								</div>
 								<div class="hero__media">
-									<div class="hero__photo">
-										<img src="./images/img-01.webp" width="1180" height="885" fetchpriority="high" alt="Медична працівниця з пробірками в лабораторії">
-									</div>
-									<div class="hero__note">
-										<div class="tile hero__note-icon">
-											<img src="./images/ico-02.svg" width="24" height="24" alt="">
-										</div>
-										<div class="hero__note-text">
-											<span>Результат за 24 години</span>
-											<span>для більшості досліджень</span>
-										</div>
-									</div>
+									<img src="./images/img-01.webp" width="1180" height="884" fetchpriority="high" alt="Медична працівниця з пробірками в лабораторії">
 								</div>
 							</div>
 						</div>
@@ -217,28 +206,18 @@
 							<div class="shell">
 								<div class="hero__content">
 									<div class="hero__text">
-										<span class="badge badge--green">Консультація лікаря</span>
-										<h2 class="text-h1">Не просто цифри — пояснення від лікаря</h2>
+										<h2 class="text-h1">Прийом лікарів у нашій клініці</h2>
 									</div>
 									<div class="hero__lead">
-										<p>Лікар розбере ваші результати, пояснить відхилення від норми та обговорить з вами варіанти лікування.</p>
+										<p>У нас працюють <strong>досвідчені лікарі з багаторічним стажем</strong>. Огляд, діагностика та аналізи в одному місці.</p>
 									</div>
-									<div class="actions hero__actions hero__actions--green">
-										<a class="btn btn--green" href="./appointment.html">Записатися на консультацію</a>
+									<div class="actions hero__actions">
+										<a class="btn" href="./appointment.html">Записатися на прийом</a>
 										<a class="btn btn--outline" href="./doctors.html">Наші лікарі</a>
 									</div>
 								</div>
-								<div class="hero__media hero__media--grid">
-									<div class="hero__photo">
-										<img src="./images/img-02.webp" width="384" height="576" fetchpriority="low" alt="Пробірки зі зразками крові в аналізаторі">
-									</div>
-									<div class="hero__photo">
-										<img src="./images/img-03.webp" width="576" height="432" fetchpriority="low" alt="Лікар за роботою">
-									</div>
-									<div class="hero__tile">
-										<span>Досвід</span>
-										<span>наших лікарів допоможе знайти відповіді на ваші питання</span>
-									</div>
+								<div class="hero__media">
+									<img src="./images/img-03.webp" width="1200" height="900" fetchpriority="low" alt="Лікар за роботою">
 								</div>
 							</div>
 						</div>
@@ -246,20 +225,17 @@
 							<div class="shell">
 								<div class="hero__content">
 									<div class="hero__text">
-										<span class="badge badge--red">Мама і дитина</span>
 										<h2 class="text-h1">Турбота про тих, хто найдорожчий</h2>
 									</div>
 									<div class="hero__lead">
 										<p>Аналізи для дітей від народження — з мінімальним об’ємом крові. Окремий дитячий кабінет і дбайливі медсестри, які вміють заспокоїти навіть найменших.</p>
 									</div>
 									<div class="actions hero__actions">
-										<a class="btn btn--red" href="./prices.html">Дитячі обстеження</a>
+										<a class="btn" href="./prices.html">Дитячі обстеження</a>
 									</div>
 								</div>
 								<div class="hero__media">
-									<div class="hero__photo">
-										<img src="./images/img-04.webp" width="1180" height="885" fetchpriority="low" alt="Мама з дитиною у пункті прийому аналізів">
-									</div>
+									<img src="./images/img-04.webp" width="1180" height="885" fetchpriority="low" alt="Мама з дитиною у пункті прийому аналізів">
 								</div>
 							</div>
 						</div>
@@ -305,7 +281,7 @@
 							</a>
 						</li>
 						<li>
-							<a class="quick-links__card quick-links__card--green" href="./preparation.html">
+							<a class="quick-links__card" href="./preparation.html">
 								<div class="tile quick-links__icon">
 									<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 										<path d="M7 3h7l5 5v13H7z"></path>
@@ -319,7 +295,7 @@
 							</a>
 						</li>
 						<li>
-							<a class="quick-links__card" href="#points">
+							<a class="quick-links__card" href="./points.html">
 								<div class="tile quick-links__icon">
 									<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 										<path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11Z"></path>
@@ -327,13 +303,13 @@
 									</svg>
 								</div>
 								<div class="quick-links__text">
-									<span>Пункт прийому</span>
+									<span>Пункти прийому аналізів</span>
 									<p>Адреса, графік, маршрут</p>
 								</div>
 							</a>
 						</li>
 						<li>
-							<a class="quick-links__card quick-links__card--red" href="./partners.html">
+							<a class="quick-links__card" href="./partners.html">
 								<div class="tile quick-links__icon">
 									<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 										<rect x="3" y="7" width="18" height="13" rx="2"></rect>
@@ -354,14 +330,13 @@
 				<div class="shell">
 					<div class="section-head">
 						<div class="section-head__text">
-							<span class="eyebrow">Аналізи та ціни</span>
 							<h2>Види досліджень</h2>
 							<p>Обирайте окреме дослідження або готову панель. Для кожного аналізу — термін, підготовка та ціна без прихованих доплат.</p>
 						</div>
 					</div>
 					<ul class="catalog__list">
 						<li>
-							<div class="catalog__card catalog__card--red">
+							<div class="catalog__card">
 								<div class="tile catalog__icon">
 									<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
 										<path d="M12 20c4-3 7-6 7-9.5A4.5 4.5 0 0 0 12 7a4.5 4.5 0 0 0-7 3.5C5 14 8 17 12 20Z"></path>
@@ -388,7 +363,7 @@
 							</div>
 						</li>
 						<li>
-							<div class="catalog__card catalog__card--green">
+							<div class="catalog__card">
 								<div class="tile catalog__icon">
 									<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
 										<circle cx="12" cy="12" r="8"></circle>
@@ -416,7 +391,7 @@
 							</div>
 						</li>
 						<li>
-							<div class="catalog__card catalog__card--red">
+							<div class="catalog__card">
 								<div class="tile catalog__icon">
 									<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
 										<path d="M6 4h12v4a6 6 0 0 1-12 0z"></path>
@@ -430,7 +405,7 @@
 							</div>
 						</li>
 						<li>
-							<div class="catalog__card catalog__card--green">
+							<div class="catalog__card">
 								<div class="tile catalog__icon">
 									<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
 										<path d="M8 3v7a4 4 0 0 0 8 0V3"></path>
@@ -496,7 +471,6 @@
 				<div class="shell">
 					<div class="section-head">
 						<div class="section-head__text">
-							<span class="eyebrow">Консультація лікарів</span>
 							<h2>Пояснимо ваші результати</h2>
 							<p>Лікарі нашої клініки розшифрують показники, підкажуть, які дослідження доповнити, і призначать лікування.</p>
 						</div>
@@ -557,7 +531,6 @@
 						<div class="about__content">
 							<div class="section-head">
 								<div class="section-head__text">
-									<span class="eyebrow">Про компанію</span>
 									<h2>Чому пацієнти обирають «Діагностика плюс»</h2>
 									<p>«Діагностика плюс» (ТОВ «Медичний центр МТМ») — клініка та незалежна медична лабораторія з власними пунктами прийому. Ми даємо точні дані, яким довіряють&nbsp;лікарі.</p>
 								</div>
@@ -567,17 +540,17 @@
 									<span class="about__value">99,8%</span>
 									<span>точність за міжнародним контролем якості</span>
 								</li>
-								<li class="about__stat about__stat--green">
+								<li class="about__stat">
 									<span class="about__value">4 год</span>
 									<span>у середньому на термінове дослідження</span>
 								</li>
-								<li class="about__stat about__stat--red">
+								<li class="about__stat">
 									<span class="about__value">180 000</span>
 									<span>досліджень щороку</span>
 								</li>
 								<li class="about__stat">
-									<span class="about__value">ISO</span>
-									<span>15189 — акредитація лабораторії</span>
+									<span class="about__value">ISO 15189</span>
+									<span>акредитація лабораторії</span>
 								</li>
 							</ul>
 							<div class="actions">
@@ -588,15 +561,11 @@
 					</div>
 				</div>
 			</section>
-			<section id="points" class="points">
+			<section class="points">
 				<div class="shell">
 					<div class="section-head">
 						<div class="section-head__text">
-							<span class="eyebrow">Наші адреси</span>
-							<h2>Де нас знайти</h2>
-						</div>
-						<div class="section-head__actions">
-							<a class="btn btn--outline btn--sm" href="./points.html">Усі пункти прийому →</a>
+							<h2>Наші адреси</h2>
 						</div>
 					</div>
 					<ul class="points__list">
@@ -684,130 +653,61 @@
 			<section class="partners">
 				<div class="shell">
 					<div class="partners__inner">
-						<div class="section-head">
-							<div class="section-head__text">
-								<span class="eyebrow eyebrow--red">Партнерам</span>
-								<h2>Клінікам, лікарям і корпоративним клієнтам</h2>
-								<p>Аутсорс лабораторних досліджень, логістика зразків, кабінет лікаря з результатами пацієнтів та профосмотри для команд від 10 осіб.</p>
+						<div class="partners__intro">
+							<div class="section-head">
+								<div class="section-head__text">
+									<h2>Клінікам, лікарям і корпоративним клієнтам</h2>
+									<p>Аутсорс лабораторних досліджень, логістика зразків, кабінет лікаря з результатами пацієнтів і профогляди для команд від 10 осіб.</p>
+								</div>
+							</div>
+							<div class="actions">
+								<a class="btn btn--navy btn--sm" href="./partners.html">Дізнатися більше</a>
+								<a class="btn btn--outline btn--sm" href="./contacts.html">Зв’язатися з нами</a>
 							</div>
 						</div>
 						<ul class="partners__list">
-							<li class="partners__item">
-								<span class="tile partners__num">01</span>
-								<p>Забір і транспортування зразків з вашої клініки</p>
+							<li>
+								<div class="tile partners__icon">
+									<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+										<rect x="3" y="7" width="18" height="13" rx="2"></rect>
+										<path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7"></path>
+										<path d="M12 10.5v6M9 13.5h6"></path>
+									</svg>
+								</div>
+								<div class="partners__text">
+									<h3>Забір і транспортування зразків</h3>
+									<p>Кур’єр забирає біоматеріал у вашій клініці й доставляє в лабораторію з дотриманням умов зберігання.</p>
+								</div>
 							</li>
-							<li class="partners__item">
-								<span class="tile partners__num partners__num--green">02</span>
-								<p>Інтеграція результатів у вашу МІС</p>
+							<li>
+								<div class="tile partners__icon">
+									<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+										<rect x="3" y="4" width="18" height="12" rx="2"></rect>
+										<path d="M8 20h8M12 16v4"></path>
+										<path d="M12 7v5"></path>
+										<path d="m9.5 9.5 2.5 2.5 2.5-2.5"></path>
+									</svg>
+								</div>
+								<div class="partners__text">
+									<h3>Результати у вашій МІС</h3>
+									<p>Готові результати надходять у медичну систему клініки — без ручного введення.</p>
+								</div>
 							</li>
-							<li class="partners__item">
-								<span class="tile partners__num partners__num--red">03</span>
-								<p>Персональний менеджер і партнерські тарифи</p>
+							<li>
+								<div class="tile partners__icon">
+									<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+										<path d="M4 14v-2a8 8 0 0 1 16 0v2"></path>
+										<path d="M4 14h2a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"></path>
+										<path d="M20 14h-2a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1z"></path>
+										<path d="M20 18v.5a2.5 2.5 0 0 1-2.5 2.5H14"></path>
+									</svg>
+								</div>
+								<div class="partners__text">
+									<h3>Персональний менеджер і партнерські тарифи</h3>
+									<p>Один контакт для всіх питань та індивідуальні умови співпраці.</p>
+								</div>
 							</li>
 						</ul>
-						<div class="actions">
-							<a class="btn btn--navy btn--sm" href="./partners.html">Дізнатися більше</a>
-							<a class="btn btn--outline btn--sm" href="./contacts.html">Зв’язатися з нами</a>
-						</div>
-					</div>
-				</div>
-			</section>
-			<section class="faq">
-				<div class="shell">
-					<div class="faq__inner">
-						<div class="faq__media">
-							<img src="./images/img-12.webp" width="1254" height="1254" loading="lazy" alt="Медсестра консультує пацієнтку у пункті прийому">
-						</div>
-						<div class="faq__content">
-							<div class="section-head">
-								<div class="section-head__text">
-									<span class="eyebrow">Пацієнтам</span>
-									<h2>Часті питання</h2>
-								</div>
-							</div>
-							<ul class="faq__list" data-faq>
-								<li class="faq__item">
-									<h3>
-										<button class="btn faq__question" type="button" aria-expanded="true" aria-controls="faq-answer-1" data-faq-toggle>
-											<span>Як підготуватися до аналізу крові?</span>
-											<svg class="plus faq__icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-												<line x1="3" y1="8" x2="13" y2="8"></line>
-												<line x1="8" y1="3" x2="8" y2="13"></line>
-											</svg>
-										</button>
-									</h3>
-									<div class="fold" id="faq-answer-1">
-										<div class="faq__answer">
-											<p>Кров здають натщесерце, 8–12 годин після останнього прийому їжі. Можна пити воду. За добу варто виключити алкоголь і надмірні фізичні навантаження.</p>
-										</div>
-									</div>
-								</li>
-								<li class="faq__item">
-									<h3>
-										<button class="btn faq__question" type="button" aria-expanded="false" aria-controls="faq-answer-2" data-faq-toggle>
-											<span>Чи потрібне направлення лікаря?</span>
-											<svg class="plus faq__icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-												<line x1="3" y1="8" x2="13" y2="8"></line>
-												<line x1="8" y1="3" x2="8" y2="13"></line>
-											</svg>
-										</button>
-									</h3>
-									<div class="fold" id="faq-answer-2">
-										<div class="faq__answer">
-											<p>Для більшості досліджень направлення не потрібне. Для окремих панелей ми попросимо уточнити мету — щоб не призначати зайве.</p>
-										</div>
-									</div>
-								</li>
-								<li class="faq__item">
-									<h3>
-										<button class="btn faq__question" type="button" aria-expanded="false" aria-controls="faq-answer-3" data-faq-toggle>
-											<span>Коли будуть готові результати?</span>
-											<svg class="plus faq__icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-												<line x1="3" y1="8" x2="13" y2="8"></line>
-												<line x1="8" y1="3" x2="8" y2="13"></line>
-											</svg>
-										</button>
-									</h3>
-									<div class="fold" id="faq-answer-3">
-										<div class="faq__answer">
-											<p>Загальноклінічні — того ж дня, біохімія та гормони — до 24 годин, ПЛР і генетика — 2–5 робочих днів. Термінові дослідження — у середньому за 4 години.</p>
-										</div>
-									</div>
-								</li>
-								<li class="faq__item">
-									<h3>
-										<button class="btn faq__question" type="button" aria-expanded="false" aria-controls="faq-answer-4" data-faq-toggle>
-											<span>Чи можна здати аналізи дитині?</span>
-											<svg class="plus faq__icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-												<line x1="3" y1="8" x2="13" y2="8"></line>
-												<line x1="8" y1="3" x2="8" y2="13"></line>
-											</svg>
-										</button>
-									</h3>
-									<div class="fold" id="faq-answer-4">
-										<div class="faq__answer">
-											<p>Так, з народження. Працює окремий дитячий кабінет, використовуємо мікропробірки з мінімальним об’ємом крові.</p>
-										</div>
-									</div>
-								</li>
-								<li class="faq__item">
-									<h3>
-										<button class="btn faq__question" type="button" aria-expanded="false" aria-controls="faq-answer-5" data-faq-toggle>
-											<span>Як оплатити дослідження?</span>
-											<svg class="plus faq__icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-												<line x1="3" y1="8" x2="13" y2="8"></line>
-												<line x1="8" y1="3" x2="8" y2="13"></line>
-											</svg>
-										</button>
-									</h3>
-									<div class="fold" id="faq-answer-5">
-										<div class="faq__answer">
-											<p>Карткою онлайн при записі, карткою або готівкою в пункті прийому. Для партнерів — безготівковий розрахунок за договором.</p>
-										</div>
-									</div>
-								</li>
-							</ul>
-						</div>
 					</div>
 				</div>
 			</section>
@@ -876,20 +776,6 @@
 					</ul>
 				</div>
 			</section>
-			<section class="cta">
-				<div class="shell">
-					<div class="cta__inner">
-						<div class="cta__text">
-							<h2>Не відкладайте перевірку здоров’я</h2>
-							<p>Запишіться на зручний час — або зателефонуйте, ми підберемо аналізи разом.</p>
-						</div>
-						<div class="actions">
-							<a class="btn btn--white" href="./appointment.html">Записатись на прийом</a>
-							<a class="btn btn--outline-white" href="tel:+380996209957">099 620-99-57</a>
-						</div>
-					</div>
-				</div>
-			</section>
 		</main>
 	
 		<footer class="footer">
@@ -898,7 +784,8 @@
 					<div class="footer__brand">
 						<div class="logo">
 							<a href="./index.html">
-								<img src="./images/logo-diagnostikaplus-white.svg" width="218" height="44" loading="lazy" alt="Діагностика плюс">
+								<img class="logo__mark" src="./images/logo-mark-white.svg" width="38" height="49" loading="lazy" alt="">
+								<span class="logo__name" translate="no">Діагностика <span>плюс</span></span>
 							</a>
 						</div>
 						<div class="footer__about">
